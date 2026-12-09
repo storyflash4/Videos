@@ -467,5 +467,283 @@
   },
   "titel": "WELCHE FARBE STECKT FEST? 🎄",
   "schluss": "HAST DU RICHTIG GETIPPT? 👇"
+ },
+ "rotgruen": {
+  "N": 300,
+  "seed": 41,
+  "gitter": [
+   {
+    "z": 0.0,
+    "abstand": 0.7,
+    "anz": 2
+   }
+  ],
+  "kugeln": [
+   {
+    "name": "Rot",
+    "r": 0.47,
+    "druck": 1.0,
+    "x": -0.7,
+    "y": 0.0,
+    "start": 1,
+    "farbe": [
+     0.8,
+     0.02,
+     0.03
+    ],
+    "masse": 1.127,
+    "sub": 3
+   },
+   {
+    "name": "Gruen",
+    "r": 0.41,
+    "druck": 1.0,
+    "x": 0.7,
+    "y": 0.0,
+    "start": 90,
+    "farbe": [
+     0.02,
+     0.35,
+     0.08
+    ],
+    "masse": 0.857,
+    "sub": 3
+   }
+  ],
+  "kamera": {
+   "a": [
+    0,
+    -5.2,
+    1.9
+   ],
+   "b": [
+    0,
+    -4.6,
+    1.5
+   ],
+   "rx": 74,
+   "lens": 30
+  },
+  "titel": "ROT ODER GRÜN? 🎄",
+  "schluss": "RICHTIG GETIPPT? 👇"
+ },
+ "stufen2": {
+  "N": 450,
+  "seed": 52,
+  "gitter": [
+   {
+    "z": 1.8,
+    "abstand": 0.85,
+    "anz": 2
+   },
+   {
+    "z": 0.6,
+    "abstand": 0.7,
+    "anz": 3
+   },
+   {
+    "z": -0.6,
+    "abstand": 0.58,
+    "anz": 3
+   }
+  ],
+  "kugeln": [
+   {
+    "name": "Silber",
+    "r": 0.37,
+    "druck": 1.0,
+    "x": -0.425,
+    "y": 0.0,
+    "start": 1,
+    "farbe": [
+     0.75,
+     0.78,
+     0.85
+    ],
+    "z": 8.0,
+    "sub": 3,
+    "masse": 0.698,
+    "metall": 0.9
+   },
+   {
+    "name": "Lila",
+    "r": 0.44,
+    "druck": 1.0,
+    "x": 0.425,
+    "y": 0.0,
+    "start": 81,
+    "farbe": [
+     0.45,
+     0.05,
+     0.6
+    ],
+    "metall": 0,
+    "z": 8.0,
+    "sub": 3,
+    "masse": 0.987
+   },
+   {
+    "name": "Orange",
+    "r": 0.55,
+    "druck": 1.0,
+    "x": 0.0,
+    "y": 0.0,
+    "start": 161,
+    "farbe": [
+     0.9,
+     0.4,
+     0.02
+    ],
+    "z": 8.0,
+    "sub": 4,
+    "masse": 1.543,
+    "metall": 0
+   },
+   {
+    "name": "Gold",
+    "r": 0.7,
+    "druck": 1.0,
+    "x": 0.0,
+    "y": 0.0,
+    "start": 241,
+    "farbe": [
+     0.9,
+     0.6,
+     0.1
+    ],
+    "z": 8.0,
+    "sub": 4,
+    "masse": 2.499,
+    "metall": 0.8
+   }
+  ],
+  "kamera": {
+   "a": [
+    0,
+    -7.5,
+    3.2
+   ],
+   "b": [
+    0,
+    -6.8,
+    2.6
+   ],
+   "rx": 70,
+   "lens": 30
+  },
+  "titel": "WELCHE KOMMT GANZ UNTEN AN? 🎄",
+  "schluss": "WAR'S DEINE? 👇"
+ },
+ "schnee2": {
+  "N": 450,
+  "seed": 63,
+  "gitter": [
+   {
+    "z": 1.8,
+    "abstand": 0.85,
+    "anz": 2
+   },
+   {
+    "z": 0.6,
+    "abstand": 0.7,
+    "anz": 3
+   },
+   {
+    "z": -0.6,
+    "abstand": 0.58,
+    "anz": 3
+   }
+  ],
+  "kugeln": [
+   {
+    "name": "Gruen",
+    "r": 0.36,
+    "druck": 1.0,
+    "x": -0.425,
+    "y": 0.0,
+    "start": 1,
+    "farbe": [
+     0.92,
+     0.94,
+     0.98
+    ],
+    "z": 8.0,
+    "sub": 3,
+    "masse": 0.661,
+    "metall": 0.0
+   },
+   {
+    "name": "Gold",
+    "r": 0.48,
+    "druck": 1.0,
+    "x": 0.425,
+    "y": 0.0,
+    "start": 81,
+    "farbe": [
+     0.92,
+     0.94,
+     0.98
+    ],
+    "metall": 0.0,
+    "z": 8.0,
+    "sub": 3,
+    "masse": 1.175
+   },
+   {
+    "name": "Rot",
+    "r": 0.42,
+    "druck": 1.0,
+    "x": 0.0,
+    "y": 0.0,
+    "start": 161,
+    "farbe": [
+     0.92,
+     0.94,
+     0.98
+    ],
+    "z": 8.0,
+    "sub": 4,
+    "masse": 0.9,
+    "metall": 0.0
+   },
+   {
+    "name": "Blau",
+    "r": 0.62,
+    "druck": 1.0,
+    "x": 0.0,
+    "y": 0.0,
+    "start": 241,
+    "farbe": [
+     0.92,
+     0.94,
+     0.98
+    ],
+    "z": 8.0,
+    "sub": 4,
+    "masse": 1.96,
+    "metall": 0.0
+   }
+  ],
+  "kamera": {
+   "a": [
+    0,
+    -7.5,
+    3.2
+   ],
+   "b": [
+    0,
+    -6.8,
+    2.6
+   ],
+   "rx": 70,
+   "lens": 30
+  },
+  "titel": "WIE TIEF FÄLLT DER SCHNEEBALL? ❄️",
+  "schluss": "WELCHER WAR'S? 👇",
+  "wand": [
+   0.04,
+   0.06,
+   0.12
+  ]
  }
 }
