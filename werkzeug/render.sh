@@ -5,7 +5,7 @@ set -e
 W=$(cd "$(dirname "$0")" && pwd); V=$1; O=$(mkdir -p "$2" && cd "$2" && pwd)
 PY=${PY:-python3}
 $PY $W/soft_v.py $W/varianten.json "$V" "$O" all > "$O/log.txt" 2>&1
-ffmpeg -v error -y -framerate 30 -i "$O/f_%04d.jpg" -c:v libx264 -crf 16 -preset veryfast -pix_fmt yuv420p "$O/roh.mp4"
+ffmpeg -v error -y -framerate 30 -i "$O/f_%04d.jpg" -vf scale=720:1280 -c:v libx264 -crf 16 -preset veryfast -pix_fmt yuv420p "$O/roh.mp4"
 TITEL=$(python3 -c "import json;print(json.load(open('$W/varianten.json'))['$V']['titel'])")
 SCHLUSS=$(python3 -c "import json;print(json.load(open('$W/varianten.json'))['$V']['schluss'])")
 ZEITEN=$(python3 -c "import json;print(' '.join(str(t) for t in sorted(json.load(open('$O/zeiten.json')).values())))")
