@@ -14,9 +14,9 @@ Text unten einfach kopieren und einfügen. Bei TikTok/Instagram einen leisen Wei
 | So 13.12. | stufen.mp4 | Wie weit kommt jede Kugel? 🎄 |
 | Di 15.12. | duell.mp4 | Gold oder Silber? 🎄 |
 | Do 17.12. | schnee.mp4 | Welche Größe passt noch? ❄️ |
-| Sa 19.12. | gitter.mp4 (nur TikTok, neuer Text: „Teil 2 – rate nochmal 👀“) | |
-| Mo 21.12. | regenbogen.mp4 (nur YouTube, falls dort am besten gelaufen) | |
-| Mi 23.12. | das Video mit den meisten Aufrufen nochmal, Text: „Heiligabend-Special 🎅 Welche Kugel?“ | |
+| Sa 19.12. | rotgruen.mp4 | Rot oder Grün? 🎄 |
+| Mo 21.12. | schnee2.mp4 | Wie tief fällt der Schneeball? ❄️ |
+| Mi 23.12. | stufen2.mp4 | Welche kommt ganz unten an? 🎄 |
 | Do 24.12. | stufen.mp4 auf Instagram (Heiligabend = viele Leute am Handy) | |
 | ab 26.12. | alle 2 Tage das beste Video der Woche erneut, mit neuem ersten Satz | |
 
