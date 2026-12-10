@@ -102,7 +102,7 @@ if modus == 'proben':
             sc.render.filepath = os.path.join(out, f'p_{f:04d}.png'); bpy.ops.render.render(write_still=True)
 if modus == 'all':
     sc.render.image_settings.file_format = 'JPEG'; sc.render.image_settings.quality = 92
-    sc.render.filepath = os.path.join(out, 'f_')
+    sc.render.filepath = os.path.join(out, 'f_'); sc.render.use_overwrite = False
     bpy.ops.render.render(animation=True)
 json.dump({f'{a}|{b}': t for (a, b), t in zeiten.items()}, open(os.path.join(out, 'zeiten.json'), 'w'))
 print('fertig', zeiten)
