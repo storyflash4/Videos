@@ -8,19 +8,19 @@ Text unten einfach kopieren und einfügen. Bei TikTok/Instagram einen leisen Wei
 
 | Datum | Datei | Titel (YouTube) / erster Satz |
 |---|---|---|
-| Do 10.12. | gitter.mp4 | Welche Kugel schafft's durch? 🎄 |
-| Fr 11.12. | riese.mp4 | Passt die Riesen-Kugel durch? 😳 |
-| Sa 12.12. | regenbogen.mp4 | Welche Farbe steckt fest? 🎄 |
-| So 13.12. | stufen.mp4 | Wie weit kommt jede Kugel? 🎄 |
-| Di 15.12. | duell.mp4 | Gold oder Silber? 🎄 |
-| Do 17.12. | schnee.mp4 | Welche Größe passt noch? ❄️ |
+| So 13.12. | gitter.mp4 | Welche Kugel schafft's durch? 🎄 |
+| Mo 14.12. | riese.mp4 | Passt die Riesen-Kugel durch? 😳 |
+| Di 15.12. | regenbogen.mp4 | Welche Farbe steckt fest? 🎄 |
+| Mi 16.12. | stufen.mp4 | Wie weit kommt jede Kugel? 🎄 |
+| Do 17.12. | duell.mp4 | Gold oder Silber? 🎄 |
+| Fr 18.12. | schnee.mp4 | Welche Größe passt noch? ❄️ |
 | Sa 19.12. | rotgruen.mp4 | Rot oder Grün? 🎄 |
 | Mo 21.12. | schnee2.mp4 | Wie tief fällt der Schneeball? ❄️ |
 | Mi 23.12. | stufen2.mp4 | Welche kommt ganz unten an? 🎄 |
-| Do 24.12. | stufen.mp4 auf Instagram (Heiligabend = viele Leute am Handy) | |
+| Do 24.12. | das Video mit den meisten Aufrufen nochmal | Heiligabend-Special 🎅 Welche Kugel? |
 | ab 26.12. | alle 2 Tage das beste Video der Woche erneut, mit neuem ersten Satz | |
 
-Weitere Videos werden ergänzt, sobald sie fertig sind (dann steht hier ein neuer Eintrag).
+Alle 9 Videos sind fertig und geprüft (1080×1920, mit Ton, 10–15 Sekunden).
 
 ## Text zum Kopieren (für alle Videos gleich, nur erste Zeile tauschen)
 
