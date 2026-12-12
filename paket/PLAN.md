@@ -1,4 +1,4 @@
-# Weihnachts-Videoplan (10.–31.12.)
+# Weihnachts-Videoplan (13.–31.12.)
 
 **Herunterladen:** Datei unten anklicken → rechts oben „Download raw file“ (Pfeil-Symbol).
 **Posten:** Jeden Tag gegen **18:00 Uhr**, gleiches Video auf **TikTok, Instagram Reels und YouTube Shorts**.
@@ -34,3 +34,6 @@ Schreib deinen Tipp in die Kommentare 👇
 - Eine kurze Frage als Titel, nicht mehr.
 - Erste 12 Stunden entscheiden – deshalb pünktlich 18 Uhr.
 - Kein Video doppelt am selben Tag auf YouTube (max. 1 pro Tag ist genug).
+
+## Wo liegen die Videos?
+GitHub: https://github.com/storyflash4/Videos/tree/paket-weihnachten/paket
